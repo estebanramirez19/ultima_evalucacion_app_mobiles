@@ -1,2 +1,1 @@
-# ultima_evalucacion_app_mobiles
-integrantes: esteban ramirez, diego arriagada y benjamin velazquez
+Aplicacion de tareas orientada a eventos conectada a firebase para dispositivos android
